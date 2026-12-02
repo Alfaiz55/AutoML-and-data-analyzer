@@ -18,7 +18,7 @@ The platform supports Classification, Regression, and Clustering tasks, making m
 
 ## 🚀 Live Demo
 
-[Try AI AutoML Analyzer](https://automl-and-data-analyzer-6lfgzrrwukhp7hsp65vyzd.streamlit.app/)
+[Try AI AutoML Analyzer](https://automl-and-data-analyzer-4au9dgwv2gdcyhwwzffdnn.streamlit.app/)
 
 ## ✨ Key Features
 
