@@ -8,7 +8,7 @@ The platform supports Classification, Regression, and Clustering tasks, making m
 
 ## 🚀 Live Demo
 
-[Try AI AutoML Analyzer](# 🤖 AI AutoML Analyzer
+# Try AI AutoML Analyzer
 
 ### Automated Machine Learning Analysis Platform
 
